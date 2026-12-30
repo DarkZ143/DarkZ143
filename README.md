@@ -21,35 +21,15 @@
 
 <br />
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## 👾 PLAYER ONE // BUILD MODE
 
-## 👾 PLAYER ONE
+<div align="center">
+<img width="100%" src="./player-hud.svg" alt="DarkZ143 player HUD, curious by nature, hands-on by choice, always iterating. Learn, build, test, ship, repeat." />
+</div>
 
-I like taking an idea from **“what if?”** to something people can use. My loop is simple: learn a tool, build a thing, test the edges, then make the next version better.
+I like taking an idea from **“what if?”** to something people can use. I learn a tool, build a thing, test the edges, then make the next version better.
 
-**Current playstyle**  `curious` · `hands-on` · `always iterating`
-
-</td>
-<td width="42%" valign="top">
-
-### 🎮 MINI STATUS SCREEN
-
-```text
-╔══════════════════════╗
-║  INSERT IDEA         ║
-║       ↓              ║
-║  BUILD  ▰▰▰▰▰▱▱      ║
-║  TEST   ▰▰▰▰▱▱▱      ║
-║  SHIP   ▰▰▰▱▱▱▱      ║
-║  REPEAT ∞            ║
-╚══════════════════════╝
-```
-
-</td>
-</tr>
-</table>
+**Playstyle** · `curious` · `hands-on` · `always iterating`
 
 ## 🧰 EQUIPPED LOADOUT
 
