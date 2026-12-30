@@ -66,7 +66,7 @@ I like taking an idea from **“what if?”** to something people can use. My lo
 ## 📡 LIVE ARCADE TELEMETRY
 
 <div align="center">
-<img height="175" src="https://streak-stats.demolab.com?user=DarkZ143&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=FF2D75&currStreakLabel=00E5FF&sideLabels=E6EDF3&dates=8B949E" alt="Contribution streak telemetry" />
+<a href="https://github.com/DarkZ143"><img width="760" src="https://streak-stats.demolab.com/?user=DarkZ143&theme=transparent&background=050816&hide_border=false&border=00E5FF&border_radius=16&stroke=7C3AED&ring=00E5FF&fire=FF2D75&currStreakNum=F2FAFF&sideNums=00E5FF&currStreakLabel=FF2D75&sideLabels=F2FAFF&dates=9BA7C0&card_width=760&card_height=230&disable_animations=false" alt="Animated live contribution streak telemetry" /></a>
 </div>
 
 <div align="center">
