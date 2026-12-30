@@ -214,14 +214,20 @@
     .telemetry-label { color: var(--muted); font: 10px ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; }
     .telemetry-value { margin: 12px 0 0; color: var(--cyan); font: 800 clamp(22px, 4vw, 36px) ui-monospace, monospace; }
     .telemetry-foot { color: var(--muted); font-size: 11px; margin-top: 7px; }
-    .co-op { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px; border: 1px solid rgba(255,45,117,.35); background: linear-gradient(110deg, rgba(255,45,117,.1), rgba(0,229,255,.05)); }
+    .co-op { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 25px; border: 1px solid rgba(255,45,117,.42); background: linear-gradient(110deg, rgba(255,45,117,.12), rgba(0,229,255,.06)); }
+    .co-op::after { content: ""; position: absolute; top: 0; bottom: 0; left: -32%; width: 24%; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(0,229,255,.12), transparent); animation: coop-sweep 5s linear infinite; }
+    .co-op-copy { position: relative; z-index: 1; }
+    .co-op-kicker { margin: 0 0 8px; color: var(--cyan); font: 10px ui-monospace, monospace; letter-spacing: .13em; text-transform: uppercase; }
+    .co-op h2 { margin: 0 0 8px; font-size: clamp(20px, 3vw, 28px); letter-spacing: -.05em; }
     .co-op p { margin: 0; max-width: 610px; color: #d1d7e8; line-height: 1.6; }
+    .co-op .button { position: relative; z-index: 1; }
     .footer { padding: 24px 0 35px; display: flex; justify-content: space-between; gap: 18px; border-top: 1px solid rgba(255,255,255,.09); color: var(--muted); font-size: 11px; }
     .footer-mark { color: var(--cyan); font-size: 10px; }
     @keyframes pulse { 50% { opacity: .48; box-shadow: 0 0 4px #42ffb0; } }
     @keyframes blink { 50% { opacity: 0; } }
     @keyframes spin { to { transform: rotate(360deg); } }
     @keyframes scan { from { transform: translateY(-80%); } to { transform: translateY(80%); } }
+    @keyframes coop-sweep { to { left: 112%; } }
     @media (max-width: 800px) {
       #vanta-bg, .hero-wash, .scanlines { height: 840px; min-height: 0; }
       .hero { min-height: 770px; padding: 54px 0 80px; }
@@ -353,8 +359,12 @@
 
         <section class="section">
           <div class="co-op">
-            <p><strong>Player two, you’re up.</strong> Have an idea, feedback, or a fun challenge? Drop by GitHub and say hi. Co-op mode is always welcome.</p>
-            <a class="button primary" href="https://github.com/DarkZ143">Join the party ↗</a>
+            <div class="co-op-copy">
+              <p class="co-op-kicker">Co-op lobby // 1 slot open</p>
+              <h2>Player two, you’re up.</h2>
+              <p>Project idea, feedback, or a fun challenge? Drop by GitHub and start co-op mode.</p>
+            </div>
+            <a class="button primary" href="https://github.com/DarkZ143">Press start ↗</a>
           </div>
         </section>
 
