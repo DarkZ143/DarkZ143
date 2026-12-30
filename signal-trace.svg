@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Signal Trace, looping neon build activity visual</title>
+  <desc id="description">A continuously looping cyan and magenta signal trace over a dark arcade grid.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.56" stop-color="#0a1026"/>
+      <stop offset="1" stop-color="#170a27"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="0.42" stop-color="#00e5ff"/>
+      <stop offset="0.78" stop-color="#ff2d75"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00e5ff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#ff2d75" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="40" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V40" fill="none" stroke="#7b8ab7" stroke-opacity=".11" stroke-width="1"/>
+    </pattern>
+    <filter id="soft-glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <path id="signal-path" d="M32 202 L96 202 L130 199 L160 204 L186 198 L208 202 L228 201 L242 193 L254 211 L265 174 L276 226 L288 113 L301 242 L315 185 L328 204 L370 201 L405 200 L440 203 L470 201 L495 198 L514 201 L533 196 L545 214 L557 168 L568 230 L582 97 L595 250 L608 184 L622 202 L663 201 L692 202 L720 197 L741 202 L762 200 L777 188 L789 212 L801 162 L812 226 L826 121 L840 239 L854 192 L868 203 L901 200 L930 198 L962 202 L990 201 L1015 198 L1031 203 L1046 194 L1058 214 L1071 169 L1082 228 L1096 112 L1110 242 L1124 190 L1140 201 L1168 202"/>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#backdrop)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="url(#grid)" stroke="#00e5ff" stroke-opacity=".22"/>
+  <path d="M24 50H1176" stroke="#e7efff" stroke-opacity=".12"/>
+  <text x="34" y="34" fill="#00e5ff" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">SIGNAL TRACE <tspan fill="#8390b2">//</tspan> BUILD ACTIVITY</text>
+  <circle cx="1106" cy="29" r="5" fill="#42ffb0">
+    <animate attributeName="opacity" values="1;.24;1" dur="1.3s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="5;4;5" dur="1.3s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1120" y="34" fill="#e5edf9" font-family="Consolas,monospace" font-size="11" letter-spacing="1">LIVE LOOP</text>
+
+  <g opacity=".3" stroke="#8492b7" stroke-width="1">
+    <path d="M32 105H1168M32 153H1168M32 250H1168" stroke-dasharray="2 8"/>
+  </g>
+  <text x="34" y="82" fill="#8793b3" font-family="Consolas,monospace" font-size="10" letter-spacing="1">INPUT</text>
+  <text x="34" y="274" fill="#8793b3" font-family="Consolas,monospace" font-size="10" letter-spacing="1">COMMIT / TEST / SHIP</text>
+
+  <use href="#signal-path" fill="none" stroke="#00e5ff" stroke-opacity=".18" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft-glow)"/>
+  <use href="#signal-path" fill="none" stroke="url(#trace)" stroke-opacity=".76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#signal-path" fill="none" stroke="#eaffff" stroke-opacity=".8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 22">
+    <animate attributeName="stroke-dashoffset" from="0" to="-216" dur="2.1s" repeatCount="indefinite"/>
+  </use>
+  <use href="#signal-path" fill="none" stroke="#ff2d75" stroke-opacity=".74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 46">
+    <animate attributeName="stroke-dashoffset" from="0" to="240" dur="3.2s" repeatCount="indefinite"/>
+  </use>
+
+  <rect x="-130" y="56" width="120" height="194" fill="url(#sweep)" opacity=".5">
+    <animate attributeName="x" values="-130;1210" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+  <circle r="5" fill="#ffffff" stroke="#00e5ff" stroke-width="3">
+    <animateMotion dur="4.2s" repeatCount="indefinite" rotate="auto"><mpath href="#signal-path"/></animateMotion>
+    <animate attributeName="r" values="4;7;4" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="3" fill="#ff2d75">
+    <animateMotion dur="4.2s" begin="-1.4s" repeatCount="indefinite" rotate="auto"><mpath href="#signal-path"/></animateMotion>
+  </circle>
+  <circle r="3" fill="#7c3aed">
+    <animateMotion dur="4.2s" begin="-2.8s" repeatCount="indefinite" rotate="auto"><mpath href="#signal-path"/></animateMotion>
+  </circle>
+
+  <path d="M34 292H1166" stroke="#e7efff" stroke-opacity=".1"/>
+  <text x="34" y="308" fill="#7e8aa8" font-family="Consolas,monospace" font-size="9" letter-spacing="1">LOOPING VISUAL // CONTRIBUTION GRID IS ON THE PROFILE</text>
+  <text x="1166" y="308" text-anchor="end" fill="#00e5ff" font-family="Consolas,monospace" font-size="9" letter-spacing="1">DARKZ143</text>
+</svg>
