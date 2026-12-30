@@ -11,6 +11,10 @@
 
 <br /><br />
 
+**[⚡ ENTER THE INTERACTIVE 3D ARENA](https://darkz143.github.io/DarkZ143/)** · Powered by Vanta.js + Three.js
+
+<br />
+
 <code>PLAYER: DARKZ143</code> &nbsp; <code>MODE: BUILD</code> &nbsp; <code>MISSION: MAKE IT REAL</code>
 
 </div>
