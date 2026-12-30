@@ -70,7 +70,7 @@ I like taking an idea from **“what if?”** to something people can use. My lo
 </div>
 
 <div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DarkZ143&bg_color=050816&color=E6EDF3&line=00E5FF&point=FF2D75&area_color=7C3AED&area=true&hide_border=true&custom_title=SIGNAL%20TRACE%20%2F%2F%20BUILD%20ACTIVITY" alt="GitHub activity signal trace" />
+<img width="100%" src="./signal-trace.svg" alt="Continuously looping neon build activity signal trace" />
 </div>
 
 ## 🐍 THE CONTRIBUTION BOSS FIGHT
