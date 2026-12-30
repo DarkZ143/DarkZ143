@@ -1,94 +1,92 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050816,25:311B92,55:7C3AED,78:00E5FF,100:FF2D75&height=270&section=header&text=DARKZ143&fontSize=84&fontColor=F8FAFC&fontAlignY=38&stroke=00E5FF&strokeWidth=2&animation=twinkling&desc=NEON%20ARCADE%20%2F%2F%20PLAYER%20ONE%20ONLINE&descSize=17&descAlignY=61" alt="DarkZ143 neon arcade animated header" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=23&duration=2400&pause=650&color=00E5FF&center=true&vCenter=true&width=760&height=55&lines=PRESS+START+TO+ENTER+THE+DEV+ARENA;IDEA+%E2%86%92+CODE+%E2%86%92+SHIP+%E2%86%92+LEVEL+UP;HAR+COMMIT+EK+NAYA+CHECKPOINT;BUILDING+THE+NEXT+THING..." alt="Animated arcade status text" />
+<img width="100%" src="./terminal-banner.svg" alt="Animated cyber terminal with DarkZ143 system status, command prompt, and scrolling code." />
 
 <br />
 
-<a href="https://github.com/DarkZ143"><img src="https://img.shields.io/badge/%E2%96%B6%20PRESS%20START-EXPLORE%20MY%20GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=050816&labelColor=FF2D75" alt="Explore DarkZ143 on GitHub" /></a>
-<img src="https://komarev.com/ghpvc/?username=DarkZ143&style=for-the-badge&color=7C3AED&label=ARCADE+VISITORS" alt="Profile visits" />
+<a href="https://github.com/DarkZ143?tab=repositories"><img src="https://img.shields.io/badge/%3E_%20OPEN%20REPOSITORIES-VIEW%20SOURCE-00FF9C?style=for-the-badge&logo=github&logoColor=030A0A&labelColor=06251D" alt="View DarkZ143 repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=DarkZ143&style=for-the-badge&color=00A86B&label=PROFILE+PINGS" alt="Profile views" />
 
 <br /><br />
 
-**[⚡ ENTER THE INTERACTIVE 3D ARENA](https://darkz143.github.io/DarkZ143/)** · Powered by Vanta.js + Three.js
+**[⌘ OPEN THE INTERACTIVE CYBER TERMINAL](https://darkz143.github.io/DarkZ143/)** · Built with Vanta.js + Three.js
 
 <br />
 
-<code>PLAYER: DARKZ143</code> &nbsp; <code>MODE: BUILD</code> &nbsp; <code>MISSION: MAKE IT REAL</code>
+<code>OPERATOR: DARKZ143</code> &nbsp; <code>STATUS: ONLINE</code> &nbsp; <code>FOCUS: BUILDING</code>
 
 </div>
 
 <br />
 
-## 👾 PLAYER ONE // BUILD MODE
+## 🖥️ OPERATOR PROFILE // BUILD LOG
 
 <div align="center">
-<img width="100%" src="./player-hud.svg" alt="DarkZ143 player HUD, curious by nature, hands-on by choice, always iterating. Learn, build, test, ship, repeat." />
+<img width="100%" src="./operator-profile.svg" alt="DarkZ143 operator profile, curious by nature, hands-on by choice, always iterating." />
 </div>
 
 I like taking an idea from **“what if?”** to something people can use. I learn a tool, build a thing, test the edges, then make the next version better.
 
-**Playstyle** · `curious` · `hands-on` · `always iterating`
+**Working style** · `curious` · `hands-on` · `always iterating`
 
-## 🧰 EQUIPPED LOADOUT
+## 🧬 TECH STACK // TOOLCHAIN MANIFEST
 
 <div align="center">
-<img width="100%" src="./loadout-hud.svg" alt="Animated equipment board with Python, Java, Rust, Git, and GitHub loadout slots" />
+<img width="100%" src="./tech-stack.svg" alt="Animated tech stack manifest with Python, Java, Rust, React, Next.js, TypeScript, Git, and GitHub." />
 </div>
 
 <div align="center">
-<sub>Python, Java, and Rust are verified from public repos. Git and GitHub power the workflow.</sub>
+<sub>Python · Java · Rust · TypeScript · React · Next.js · Git · GitHub</sub>
 </div>
 
-## 📡 LIVE ARCADE TELEMETRY
+## 📡 CONTRIBUTION SIGNALS
 
 <div align="center">
-<a href="https://github.com/DarkZ143"><img width="760" src="https://streak-stats.demolab.com/?user=DarkZ143&theme=transparent&background=050816&hide_border=false&border=00E5FF&border_radius=16&stroke=7C3AED&ring=00E5FF&fire=FF2D75&currStreakNum=F2FAFF&sideNums=00E5FF&currStreakLabel=FF2D75&sideLabels=F2FAFF&dates=9BA7C0&card_width=760&card_height=230&disable_animations=false" alt="Animated live contribution streak telemetry" /></a>
+<a href="https://github.com/DarkZ143"><img width="760" src="https://streak-stats.demolab.com/?user=DarkZ143&theme=transparent&background=030A0A&hide_border=false&border=00FF9C&border_radius=16&stroke=007A58&ring=00FF9C&fire=00D9FF&currStreakNum=F2FFF9&sideNums=00FF9C&currStreakLabel=00D9FF&sideLabels=F2FFF9&dates=86A99A&card_width=760&card_height=230&disable_animations=false" alt="Animated live contribution streak signals" /></a>
 </div>
 
 <div align="center">
-<img width="100%" src="./signal-trace.svg" alt="Continuously looping neon build activity signal trace" />
+<img width="100%" src="./signal-trace.svg" alt="Continuously looping terminal signal trace for build activity." />
 </div>
 
-## 🐍 THE CONTRIBUTION BOSS FIGHT
+## 📈 CONTRIBUTION STREAM
 
-Every lit square is a checkpoint. The snake runs across your GitHub contribution grid and refreshes from the included Actions workflow.
+The snake animation moves through the GitHub contribution grid and refreshes through the included Actions workflow.
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DarkZ143/DarkZ143/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DarkZ143/DarkZ143/output/github-contribution-grid-snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/DarkZ143/DarkZ143/output/github-contribution-grid-snake.svg" alt="Animated contribution grid snake" />
+  <img width="100%" src="https://raw.githubusercontent.com/DarkZ143/DarkZ143/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution grid stream" />
 </picture>
 </div>
 
-### 🏅 UNLOCKED QUESTS
+### REPOSITORY LOGS
 
 - [Bankers’ Algorithm in Python](https://github.com/DarkZ143/Bankers-Algorithm-implementation-in-Python) · Python
 - [Hybrid Inheritance Program](https://github.com/DarkZ143/Hierarchical-inheritance-or-Hybrid-inheritance) · Java
 - [Rust Learning Run](https://github.com/DarkZ143/Rust_Learning) · Rust
 
-## 🕹️ SELECT YOUR NEXT SCREEN
+## 🔗 OPEN CHANNELS
 
 <div align="center">
 
-[![Projects](https://img.shields.io/badge/01%20%2F%20PROJECTS-OPEN%20THE%20ARCADE-7C3AED?style=for-the-badge&labelColor=050816)](https://github.com/DarkZ143?tab=repositories)
-[![Activity](https://img.shields.io/badge/02%20%2F%20ACTIVITY-CHECK%20THE%20RUN-00E5FF?style=for-the-badge&labelColor=050816)](https://github.com/DarkZ143)
-[![Follow](https://img.shields.io/badge/03%20%2F%20FOLLOW-JOIN%20THE%20PARTY-FF2D75?style=for-the-badge&labelColor=050816)](https://github.com/DarkZ143)
+[![Repositories](https://img.shields.io/badge/01%20%2F%20REPOSITORIES-INSPECT%20THE%20CODE-00FF9C?style=for-the-badge&labelColor=030A0A)](https://github.com/DarkZ143?tab=repositories)
+[![Activity](https://img.shields.io/badge/02%20%2F%20ACTIVITY-READ%20THE%20SIGNALS-00D9FF?style=for-the-badge&labelColor=030A0A)](https://github.com/DarkZ143)
+[![Follow](https://img.shields.io/badge/03%20%2F%20FOLLOW-CONNECT%20ON%20GITHUB-00A86B?style=for-the-badge&labelColor=030A0A)](https://github.com/DarkZ143)
 
 </div>
 
-## 🕹️ CO-OP LOBBY
+## 🤝 COLLABORATION CHANNEL
 
-Got a project idea, feedback, or a fun challenge? **Player two, you're up.**
+Have a project idea, feedback, or a fun challenge? **Open a channel on GitHub.**
 
 <div align="center">
 
-<a href="https://github.com/DarkZ143"><img width="100%" src="./coop-arena.svg" alt="Player two, join the party on GitHub" /></a>
+<a href="https://github.com/DarkZ143"><img width="100%" src="./contact-channel.svg" alt="Animated collaboration invitation to connect with DarkZ143 on GitHub." /></a>
 
 <br />
 
-**[↗ Open GitHub and join co-op](https://github.com/DarkZ143)** · GG, see you in the next commit.
+**[↗ Open GitHub and say hi](https://github.com/DarkZ143)** · Catch you in the next commit.
 
 </div>

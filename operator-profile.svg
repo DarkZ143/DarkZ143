@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title description">
+  <title id="title">DarkZ143 operator profile panel</title>
+  <desc id="description">A looping cyber terminal profile card showing a build-focused developer and the research, prototype, test, ship cycle.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030a0a"/>
+      <stop offset=".55" stop-color="#0b1228"/>
+      <stop offset="1" stop-color="#071b16"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff9c"/>
+      <stop offset=".5" stop-color="#007a58"/>
+      <stop offset="1" stop-color="#00d9ff"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff9c" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00ff9c" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#00d9ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7482a8" stroke-opacity=".1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="350" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="348" rx="17" fill="url(#grid)" stroke="#00ff9c" stroke-opacity=".3" stroke-width="2"/>
+  <path d="M22 54H1178" stroke="#e7efff" stroke-opacity=".13"/>
+
+  <text x="34" y="35" fill="#00ff9c" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">OPERATOR PROFILE <tspan fill="#8793b3">//</tspan> DARKZ143</text>
+  <circle cx="1090" cy="30" r="5" fill="#42ffb0">
+    <animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1107" y="35" fill="#eef6ff" font-family="Consolas,monospace" font-size="11" letter-spacing="1">SYSTEM ONLINE</text>
+
+  <path d="M30 79H734V320H30Z" fill="#070c1d" fill-opacity=".54" stroke="#007a58" stroke-opacity=".3"/>
+  <path d="M30 79H734" stroke="url(#neon)" stroke-width="3"/>
+  <text x="58" y="119" fill="#00d9ff" font-family="Consolas,monospace" font-size="11" font-weight="700" letter-spacing="3">SYSTEMS BUILDER // CURIOUS BY NATURE</text>
+  <text x="54" y="176" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="43" font-weight="900" letter-spacing="-1">CURIOUS BY NATURE.</text>
+  <text x="58" y="213" fill="#c2cde2" font-family="Arial,sans-serif" font-size="18">Hands-on by choice. Always iterating.</text>
+  <path d="M58 239H686" stroke="#dce8ff" stroke-opacity=".12"/>
+
+  <g font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1">
+    <rect x="58" y="260" width="125" height="35" rx="6" fill="#071827" stroke="#00ff9c" stroke-opacity=".55"/>
+    <text x="120" y="282" text-anchor="middle" fill="#bffaff">CURIOUS</text>
+    <rect x="195" y="260" width="135" height="35" rx="6" fill="#17102c" stroke="#007a58" stroke-opacity=".6"/>
+    <text x="262" y="282" text-anchor="middle" fill="#b9ffe6">HANDS-ON</text>
+    <rect x="342" y="260" width="160" height="35" rx="6" fill="#230d23" stroke="#00d9ff" stroke-opacity=".55"/>
+    <text x="422" y="282" text-anchor="middle" fill="#c9fff0">ITERATING</text>
+  </g>
+
+  <path d="M760 79H1170V320H760Z" fill="#090d20" fill-opacity=".68" stroke="#00ff9c" stroke-opacity=".28"/>
+  <path d="M760 79H1170" stroke="#00d9ff" stroke-width="3"/>
+  <text x="786" y="112" fill="#aebad3" font-family="Consolas,monospace" font-size="10" letter-spacing="2">BUILD_PIPELINE.log</text>
+  <text x="786" y="145" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="20" font-weight="700">From idea to shipped.</text>
+
+  <g font-family="Consolas,monospace" font-size="12" font-weight="700">
+    <text x="790" y="184" fill="#00ff9c">01</text><text x="827" y="184" fill="#e5ecfb">RESEARCH</text>
+    <text x="790" y="216" fill="#007a58">02</text><text x="827" y="216" fill="#e5ecfb">PROTOTYPE</text>
+    <text x="790" y="248" fill="#00d9ff">03</text><text x="827" y="248" fill="#e5ecfb">TEST</text>
+    <text x="790" y="280" fill="#42ffb0">04</text><text x="827" y="280" fill="#e5ecfb">SHIP</text>
+  </g>
+  <path d="M918 180H1136M918 212H1136M918 244H1136M918 276H1136" stroke="#8290b3" stroke-opacity=".16" stroke-width="5"/>
+  <path d="M918 180H1136" stroke="#00ff9c" stroke-opacity=".62" stroke-width="5" stroke-dasharray="28 190">
+    <animate attributeName="stroke-dashoffset" from="0" to="-218" dur="3.8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M918 212H1136" stroke="#007a58" stroke-opacity=".62" stroke-width="5" stroke-dasharray="28 190">
+    <animate attributeName="stroke-dashoffset" from="0" to="-218" dur="3.1s" repeatCount="indefinite"/>
+  </path>
+  <path d="M918 244H1136" stroke="#00d9ff" stroke-opacity=".62" stroke-width="5" stroke-dasharray="28 190">
+    <animate attributeName="stroke-dashoffset" from="0" to="-218" dur="4.4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M918 276H1136" stroke="#42ffb0" stroke-opacity=".62" stroke-width="5" stroke-dasharray="28 190">
+    <animate attributeName="stroke-dashoffset" from="0" to="-218" dur="3.5s" repeatCount="indefinite"/>
+  </path>
+
+  <rect x="-180" y="80" width="150" height="240" fill="url(#sweep)" opacity=".55">
+    <animate attributeName="x" values="-180;1210" dur="6.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1170" y="336" text-anchor="end" fill="#8290aa" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">OBSERVE → BUILD → TEST → SHIP → ITERATE ∞</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">DarkZ143 cyber terminal banner</title>
+  <desc id="description">An animated green terminal header with scrolling code, an online status, and a blinking command cursor.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030a0a"/>
+      <stop offset=".62" stop-color="#061712"/>
+      <stop offset="1" stop-color="#03100d"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff9c" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00ff9c" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#00d9ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#4c806b" stroke-opacity=".12"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="screen"><rect x="1" y="1" width="1198" height="298" rx="18"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="300" rx="19" fill="url(#background)"/>
+  <g clip-path="url(#screen)">
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <path d="M760 0V300M960 0V300" stroke="#00ff9c" stroke-opacity=".08"/>
+
+    <g fill="#00ff9c" font-family="Consolas,monospace" font-size="12" opacity=".14">
+      <g>
+        <text x="820" y="28">01 10 11 00</text><text x="820" y="54">10 01 00 11</text><text x="820" y="80">11 00 10 01</text><text x="820" y="106">00 11 01 10</text><text x="820" y="132">01 10 11 00</text><text x="820" y="158">10 01 00 11</text><text x="820" y="184">11 00 10 01</text><text x="820" y="210">00 11 01 10</text><text x="820" y="236">01 10 11 00</text><text x="820" y="262">10 01 00 11</text><text x="820" y="288">11 00 10 01</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 26;0 0" dur="7s" repeatCount="indefinite"/>
+      </g>
+      <g opacity=".75">
+        <text x="1000" y="16">const system = online;</text><text x="1000" y="42">build();</text><text x="1000" y="68">test();</text><text x="1000" y="94">ship();</text><text x="1000" y="120">git status --short</text><text x="1000" y="146">git commit -m build</text><text x="1000" y="172">await nextIdea()</text><text x="1000" y="198">return improve;</text><text x="1000" y="224">0101 1100 1001</text><text x="1000" y="250">system.ready = true</text><text x="1000" y="276">0100 0011 1010</text>
+        <animateTransform attributeName="transform" type="translate" values="0 24;0 0;0 24" dur="9s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <rect x="28" y="25" width="1144" height="32" rx="5" fill="#07140f" stroke="#00ff9c" stroke-opacity=".24"/>
+    <circle cx="48" cy="41" r="5" fill="#00ff9c">
+      <animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="64" y="45" fill="#94b9a7" font-family="Consolas,monospace" font-size="12" letter-spacing="1.2">SECURE SHELL <tspan fill="#00ff9c">//</tspan> DARKZ143</text>
+    <text x="1148" y="45" text-anchor="end" fill="#00ff9c" font-family="Consolas,monospace" font-size="11" letter-spacing="1">SYSTEM ONLINE</text>
+
+    <text x="54" y="151" fill="#00ff9c" font-family="Consolas,monospace" font-size="62" font-weight="900" letter-spacing="-2" filter="url(#glow)">DARKZ143</text>
+    <text x="57" y="184" fill="#dfffee" font-family="Consolas,monospace" font-size="17" letter-spacing="3">CYBER DEVLOG <tspan fill="#00d9ff">//</tspan> IDEAS INTO SOFTWARE</text>
+
+    <rect x="57" y="222" width="478" height="37" rx="4" fill="#030b08" stroke="#00ff9c" stroke-opacity=".32"/>
+    <text x="73" y="246" fill="#8eb49f" font-family="Consolas,monospace" font-size="13">operator@darkz143:~$ <tspan fill="#00ff9c">initialize_profile</tspan></text>
+    <rect x="431" y="232" width="8" height="16" rx="1" fill="#00ff9c">
+      <animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="57" y="280" fill="#718d7e" font-family="Consolas,monospace" font-size="10" letter-spacing="1.2">PYTHON · JAVA · RUST · TYPESCRIPT · REACT · NEXT.JS</text>
+
+    <path d="M1 74H1199" stroke="url(#edge)" stroke-width="1" opacity=".52">
+      <animate attributeName="opacity" values=".14;.65;.14" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <rect x="-320" y="0" width="120" height="300" fill="url(#edge)" opacity=".13">
+      <animate attributeName="x" from="-320" to="1400" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="#00ff9c" stroke-opacity=".4" stroke-width="2"/>
+</svg>
