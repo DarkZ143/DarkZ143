@@ -33,14 +33,12 @@ I like taking an idea from **“what if?”** to something people can use. I lea
 
 ## 🧰 EQUIPPED LOADOUT
 
-### VERIFIED LANGUAGE LOADOUT
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,rust,git,github&theme=dark" alt="Python, Java, Rust, Git, and GitHub" />
+<img width="100%" src="./loadout-hud.svg" alt="Animated equipment board with Python, Java, Rust, Git, and GitHub loadout slots" />
 </div>
 
 <div align="center">
-<sub>Python · Java · Rust — verified from your public repositories.</sub>
+<sub>Python, Java, and Rust are verified from public repos. Git and GitHub power the workflow.</sub>
 </div>
 
 ## 📡 LIVE ARCADE TELEMETRY

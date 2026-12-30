@@ -196,7 +196,10 @@
     .section h2 { margin: 0; font-size: clamp(26px, 4vw, 42px); letter-spacing: -.06em; }
     .section-note { max-width: 400px; color: var(--muted); font-size: 13px; line-height: 1.6; }
     .loadout { display: flex; flex-wrap: wrap; gap: 10px; }
-    .pill { padding: 12px 15px; border: 1px solid rgba(139,92,246,.34); background: linear-gradient(135deg, rgba(20,17,48,.85), rgba(8,15,32,.86)); color: #dbe5ff; font-size: 10px; }
+    .pill { padding: 12px 15px; border: 1px solid rgba(139,92,246,.34); background: linear-gradient(135deg, rgba(20,17,48,.85), rgba(8,15,32,.86)); color: #dbe5ff; font-size: 10px; animation: loadout-pulse 3.4s ease-in-out infinite alternate; }
+    .pill:nth-child(2) { animation-delay: .35s; }
+    .pill:nth-child(3) { animation-delay: .7s; }
+    .pill:nth-child(4) { animation-delay: 1.05s; }
     .pill b { color: var(--cyan); margin-right: 8px; }
     .quest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
     .quest { position: relative; min-height: 180px; padding: 19px; overflow: hidden; border: 1px solid rgba(255,255,255,.1); background: var(--panel); text-decoration: none; transition: transform .2s ease, border-color .2s ease; }
@@ -234,6 +237,7 @@
     @keyframes scan { from { transform: translateY(-80%); } to { transform: translateY(80%); } }
     @keyframes coop-sweep { to { left: 112%; } }
     @keyframes telemetry-glide { to { left: 110%; } }
+    @keyframes loadout-pulse { from { border-color: rgba(139,92,246,.34); box-shadow: 0 0 0 rgba(0,229,255,0); } to { border-color: rgba(0,229,255,.65); box-shadow: 0 0 18px rgba(0,229,255,.1); } }
     @media (max-width: 800px) {
       #vanta-bg, .hero-wash, .scanlines { height: 840px; min-height: 0; }
       .hero { min-height: 770px; padding: 54px 0 80px; }
