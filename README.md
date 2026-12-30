@@ -49,21 +49,19 @@ I like taking an idea from **“what if?”** to something people can use. My lo
 
 ## 🧰 EQUIPPED LOADOUT
 
-### Languages detected across public repos
+### VERIFIED LANGUAGE LOADOUT
 
 <div align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkZ143&layout=donut-vertical&theme=transparent&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=E6EDF3&langs_count=8" alt="Live public repository language loadout" />
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git and GitHub tools" />
+<img src="https://skillicons.dev/icons?i=python,java,rust,git,github&theme=dark" alt="Python, Java, Rust, Git, and GitHub" />
 </div>
 
 <div align="center">
-<sub>Language stats update from public repositories. Your loadout grows as the projects do.</sub>
+<sub>Python · Java · Rust — verified from your public repositories.</sub>
 </div>
 
 ## 📡 LIVE ARCADE TELEMETRY
 
 <div align="center">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=DarkZ143&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=FF2D75&text_color=E6EDF3" alt="Live GitHub stats" />
 <img height="175" src="https://streak-stats.demolab.com?user=DarkZ143&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=FF2D75&currStreakLabel=00E5FF&sideLabels=E6EDF3&dates=8B949E" alt="Contribution streak telemetry" />
 </div>
 
@@ -83,9 +81,11 @@ Every lit square is a checkpoint. The snake runs across your GitHub contribution
 </picture>
 </div>
 
-<div align="center">
-<img width="88%" src="https://github-profile-trophy.vercel.app/?username=DarkZ143&theme=discord&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub achievement cabinet" />
-</div>
+### 🏅 UNLOCKED QUESTS
+
+- [Bankers’ Algorithm in Python](https://github.com/DarkZ143/Bankers-Algorithm-implementation-in-Python) · Python
+- [Hybrid Inheritance Program](https://github.com/DarkZ143/Hierarchical-inheritance-or-Hybrid-inheritance) · Java
+- [Rust Learning Run](https://github.com/DarkZ143/Rust_Learning) · Rust
 
 ## 🕹️ SELECT YOUR NEXT SCREEN
 
