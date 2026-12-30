@@ -101,14 +101,16 @@ Every lit square is a checkpoint. The snake runs across your GitHub contribution
 
 </div>
 
-## 💬 PLAYER TWO, YOU'RE UP
+## 🕹️ CO-OP LOBBY
 
-Have a project idea, feedback, or a fun challenge? Drop by GitHub and say hi. **Co-op mode is always welcome.**
+Got a project idea, feedback, or a fun challenge? **Player two, you're up.**
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2600&pause=1000&color=FF2D75&center=true&vCenter=true&width=700&height=45&lines=THANKS+FOR+PLAYING;GG+%E2%80%94+SEE+YOU+IN+THE+NEXT+COMMIT;NOW+LOADING+THE+NEXT+LEVEL..." alt="Animated arcade sign-off" />
+<a href="https://github.com/DarkZ143"><img width="100%" src="./coop-arena.svg" alt="Player two, join the party on GitHub" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:FF2D75,35:7C3AED,70:00E5FF,100:050816&height=150&section=footer&animation=twinkling" alt="Animated neon arcade footer" />
+<br />
+
+**[↗ Open GitHub and join co-op](https://github.com/DarkZ143)** · GG, see you in the next commit.
 
 </div>
